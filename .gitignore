@@ -1,0 +1,16 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Runtime
+config.json
+logs/
+
+# Internal
+ref.md
+.omc/
